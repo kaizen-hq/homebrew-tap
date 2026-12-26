@@ -1,8 +1,8 @@
 class Board < Formula
   desc "Monitor local agents from one terminal"
   homepage "https://github.com/kaizen-hq/Kaizen.AgentBoard"
-  url "https://github.com/kaizen-hq/Kaizen.AgentBoard/releases/download/v0.8.2/board-0.8.2-osx-arm64.zip"
-  sha256 "2614b07c8059144916dfd2f76c288b4ecc753b364c1ad9c57571f17073d8247a"
+  url "https://github.com/kaizen-hq/Kaizen.AgentBoard/releases/download/v0.8.6/board-0.8.6-osx-arm64.zip"
+  sha256 "be9c2da4d8db9722c17301c97892a4c2ac1e6cdbcf19de3eb680c5e82a01d0ec"
   license "MIT"
 
   depends_on arch: :arm64
